@@ -25,8 +25,9 @@ Her research interests mainly lie in affective computing, computational paraling
 * 2023–2024: Continued publications in leading AI venues including ICASSP, IJCNN, and EUSIPCO.
 
 
-# Professional Activities (Ongoing)
-* Special Issue: <a href="https://spj.science.org/page/cbsystems/si/audio-inspired-methods-for-healthcare" target="_blank">Audio-Inspired Methods for Healthcare</a>, Cyborg and Bionic Systems (IF 2025: 20.9)
+# Activities (Ongoing)
+* Special Session: "<a href="https://interspeech2027-hardening-speech.github.io" target="_blank">Hardening Speech Foundation Models and Voice Agents: Safety, Security, Privacy, and Provenance</a>", INTERSPEECH 2027.
+* Special Session: "Emotion-Aware Intelligence: Better Perception, Understanding, and Interaction", ICASSP 2027.
 
 
 # Research Topics

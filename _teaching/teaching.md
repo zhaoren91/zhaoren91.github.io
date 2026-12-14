@@ -8,6 +8,9 @@ author_profile: true
 
 # Lectures and Tutorials
 
+## Aalborg University
+* WS 2026: Lecture: Perception and Acquisition of Data
+
 ## University of Bremen
 * SS 2023-2026: Lecture: Fundamentals of Machine Learning (Bachelor)
 
@@ -40,17 +43,20 @@ WS 2017/18:
 
 # Supervision
 
+## PhD (co-)supervision
+* Kumar Kaustubh, "Brain-Adaptive Auditory Learning", Aalborg University, co-supervision with Prof. Jan Østergaard, since 2026/11.
+
 ## PhD mentoring
-* Mira Richts, “Delirium detection from speech”, University of Bremen, Co-supervision with Prof. Tanja Schultz, since 2025
-* Rathi Adarshi Rammohan, “Hate speech detection”, University of Bremen, Co-supervision with Prof. Tanja Schultz, 2023-2027
-* Kevin Scheck, “Electromyography to speech conversion”, University of Bremen, Co-supervision with Prof. Tanja Schultz, 2023-2026
-* Peter Wißbrock, “Industrial sound analysis”, Leibniz University Hannover, Co-supervision with Prof. Wolfgang Nejdl, 2022-2026
-* Yi Chang, “Computer audition for respiratory and mental health”, Imperial College London, Co-supervision with Prof. Björn Schuller, 2020-2025
+* Mira Richts, “Delirium detection from speech”, University of Bremen, research guidance under the supervision of Prof. Tanja Schultz, since 2025.
+* Rathi Adarshi Rammohan, “Hate speech detection”, University of Bremen, research guidance under the supervision of Prof. Tanja Schultz, 2023-2027.
+* Kevin Scheck, “Electromyography to speech conversion”, University of Bremen, research guidance under the supervision of Prof. Tanja Schultz, 2023-2026.
+* Peter Wißbrock, “Industrial sound analysis”, Leibniz University Hannover, research guidance under the supervision of Prof. Wolfgang Nejdl, 2022-2026.
+* Yi Chang, “Computer audition for respiratory and mental health”, Imperial College London, research guidance under the supervision of Prof. Björn Schuller, 2020-2025.
 
 ## Bachelor / Master supervision
 * Jonas Geschonke, “Silent speech interfaces”, Master thesis, University of Bremen, 2026. 
 * Paul Bernhard, “Hate speech detection”, Master thesis, University of Bremen, 2026.
-* Sarai Lopez Quezada, “Analysis of Individual Speaker Features on Group-level Emotion Recognition from Speech”, Master thesis, co-supervise, 2025
+* Sarai Lopez Quezada, “Analysis of Individual Speaker Features on Group-level Emotion Recognition from Speech”, Master thesis, co-supervision, 2025
 * Wei Wang, “Towards Automatic Heart Sound Segmentation”, Master thesis, Leibniz University Hannover,  2022.
 * Hao Yu, “Automated Audio Captioning with Transformer”, Master thesis, Leibniz University Hannover, 07/2022-12/2022.
 * Tianyi Zhou, “Multi-task Learning with Attention-based Task Relationship Modeling for COVID-19 Cough Sound Analysis”,  Master thesis, Leibniz University Hannover, 2022.

@@ -7,14 +7,30 @@ author_profile: true
 {% include base_path %}
 
 <a href="" target="_blank"></a>
+# <a href="https://vbn.aau.dk/en/projects/towards-multimodal-speech-decoding-for-acquired-speech-impairment/" target="_blank">Towards Multimodal Speech Decoding for Acquired Speech Impairments</a>: 
+*Runtime*: 2027
+
+*Role*: PI
+
+*Partners*: Erika G. Spaich (PI), Jan Østergaard (Co-PI), Prithvi Ravi Kantan (Co-PI)
+
+*Abstract*: Stroke and traumatic brain injury are major global health burdens that can impair speech production, causing disorders such as dysarthria, dysphonia, aphasia, and aphonia, often resulting in persistent communication difficulties and reduced quality of life. While previous research has explored acoustic speech recognition and reconstruction, audio alone cannot capture the underlying articulatory movements and muscle activity. Integrating complementary speech-production signals remains underexplored, particularly for Danish, where limited linguistic resources constrain clinical data collection. To address these gaps, this project will develop a multimodal recording platform combining high-speed throat video, facial video, sEMG, and audio to capture complementary aspects of speech production. We will establish a reduced Danish speech dataset from healthy speakers, investigate multimodal speech recognition, and conduct pilot studies involving individuals with dysarthria and expressive aphasia, laying the foundation for clinically relevant assistive communication technologies.
+
+
+<a href="" target="_blank"></a>
 # Silent Paralinguistics (funded by DFG)
 *Runtime*: 2024 - 2027
+
+*Role*: Participant
 
 *Abstract*: As the state-of-the-art speech synthesis from Electromyography (EMG) signals lack of paralinguistic information, this project aims to detect paralinguistics from EMG and integrate the detected information into EMG-to-Speech conversion models.
 
 <a href="" target="_blank"></a>
 # MyVoice: Myoelectric Vocal Interaction and Communication Engine (funded by DFG)
 *Runtime*: 2022 - 2025
+
+*Role*: Participant
+
 *Abstract*: The goal is to synthesise speech from surface Electromyography (EMG) signals, thereby helping patients who cannot produce acoustic speech. 
 
 
