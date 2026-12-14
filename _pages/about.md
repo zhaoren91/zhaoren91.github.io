@@ -25,7 +25,7 @@ Her research interests mainly lie in affective computing, computational paraling
 * 2023–2024: Continued publications in leading AI venues including ICASSP, IJCNN, and EUSIPCO.
 
 
-# Activities (Ongoing)
+# Ongoing Activities
 * Special Session: "<a href="https://interspeech2027-hardening-speech.github.io" target="_blank">Hardening Speech Foundation Models and Voice Agents: Safety, Security, Privacy, and Provenance</a>", INTERSPEECH 2027.
 * Special Session: "Emotion-Aware Intelligence: Better Perception, Understanding, and Interaction", ICASSP 2027.
 

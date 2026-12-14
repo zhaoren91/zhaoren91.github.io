@@ -7,7 +7,7 @@ author_profile: true
 {% include base_path %}
 
 <a href="" target="_blank"></a>
-# <a href="https://vbn.aau.dk/en/projects/towards-multimodal-speech-decoding-for-acquired-speech-impairment/" target="_blank">Towards Multimodal Speech Decoding for Acquired Speech Impairments</a>: 
+# <a href="https://vbn.aau.dk/en/projects/towards-multimodal-speech-decoding-for-acquired-speech-impairment/" target="_blank">Towards Multimodal Speech Decoding for Acquired Speech Impairments</a>
 *Runtime*: 2027
 
 *Role*: PI
